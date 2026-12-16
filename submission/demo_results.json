@@ -1,0 +1,275 @@
+{
+  "synthetic": true,
+  "requests": [
+    {
+      "name": "Student 1",
+      "budget": 120,
+      "diet": "veg",
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00"
+    },
+    {
+      "name": "Student 2",
+      "budget": 150,
+      "diet": "nonveg",
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00"
+    },
+    {
+      "name": "Student 3",
+      "budget": 130,
+      "diet": "veg",
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00"
+    },
+    {
+      "name": "Student 4",
+      "budget": 145,
+      "diet": "nonveg",
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00"
+    },
+    {
+      "name": "Student 5",
+      "budget": 110,
+      "diet": "veg",
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00"
+    },
+    {
+      "name": "Student 6",
+      "budget": 160,
+      "diet": "nonveg",
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00"
+    },
+    {
+      "name": "Student 7",
+      "budget": 125,
+      "diet": "veg",
+      "hub": "Hostel B gate",
+      "window": "20:30–21:00"
+    },
+    {
+      "name": "Student 8",
+      "budget": 145,
+      "diet": "nonveg",
+      "hub": "Hostel B gate",
+      "window": "20:30–21:00"
+    },
+    {
+      "name": "Student 9",
+      "budget": 115,
+      "diet": "veg",
+      "hub": "Hostel B gate",
+      "window": "20:30–21:00"
+    },
+    {
+      "name": "Student 10",
+      "budget": 155,
+      "diet": "nonveg",
+      "hub": "Hostel B gate",
+      "window": "20:30–21:00"
+    },
+    {
+      "name": "Student 11",
+      "budget": 90,
+      "diet": "veg",
+      "hub": "Main gate",
+      "window": "18:30–19:00"
+    },
+    {
+      "name": "Student 12",
+      "budget": 130,
+      "diet": "nonveg",
+      "hub": "Main gate",
+      "window": "18:30–19:00"
+    }
+  ],
+  "pools": [
+    {
+      "id": 1,
+      "hub": "Hostel A gate",
+      "window": "19:30–20:00",
+      "restaurant": "Spice Stop",
+      "members": [
+        {
+          "id": 1,
+          "name": "Student 2",
+          "diet": "nonveg",
+          "budget": 150,
+          "meal": "Egg rice",
+          "list_price": 105,
+          "food": 100,
+          "fee": 8,
+          "total": 108,
+          "baseline": 135,
+          "saving": 27
+        },
+        {
+          "id": 3,
+          "name": "Student 4",
+          "diet": "nonveg",
+          "budget": 145,
+          "meal": "Egg rice",
+          "list_price": 105,
+          "food": 100,
+          "fee": 8,
+          "total": 108,
+          "baseline": 135,
+          "saving": 27
+        },
+        {
+          "id": 5,
+          "name": "Student 6",
+          "diet": "nonveg",
+          "budget": 160,
+          "meal": "Egg rice",
+          "list_price": 105,
+          "food": 100,
+          "fee": 8,
+          "total": 108,
+          "baseline": 135,
+          "saving": 27
+        },
+        {
+          "id": 0,
+          "name": "Student 1",
+          "diet": "veg",
+          "budget": 120,
+          "meal": "Dal and rice",
+          "list_price": 89,
+          "food": 85,
+          "fee": 8,
+          "total": 93,
+          "baseline": 119,
+          "saving": 26
+        },
+        {
+          "id": 2,
+          "name": "Student 3",
+          "diet": "veg",
+          "budget": 130,
+          "meal": "Dal and rice",
+          "list_price": 89,
+          "food": 85,
+          "fee": 8,
+          "total": 93,
+          "baseline": 119,
+          "saving": 26
+        },
+        {
+          "id": 4,
+          "name": "Student 5",
+          "diet": "veg",
+          "budget": 110,
+          "meal": "Dal and rice",
+          "list_price": 89,
+          "food": 85,
+          "fee": 8,
+          "total": 93,
+          "baseline": 119,
+          "saving": 26
+        }
+      ],
+      "trip_cost": 45,
+      "total": 603,
+      "saving": 159
+    },
+    {
+      "id": 2,
+      "hub": "Hostel B gate",
+      "window": "20:30–21:00",
+      "restaurant": "Spice Stop",
+      "members": [
+        {
+          "id": 7,
+          "name": "Student 8",
+          "diet": "nonveg",
+          "budget": 145,
+          "meal": "Egg rice",
+          "list_price": 105,
+          "food": 100,
+          "fee": 12,
+          "total": 112,
+          "baseline": 135,
+          "saving": 23
+        },
+        {
+          "id": 9,
+          "name": "Student 10",
+          "diet": "nonveg",
+          "budget": 155,
+          "meal": "Egg rice",
+          "list_price": 105,
+          "food": 100,
+          "fee": 12,
+          "total": 112,
+          "baseline": 135,
+          "saving": 23
+        },
+        {
+          "id": 6,
+          "name": "Student 7",
+          "diet": "veg",
+          "budget": 125,
+          "meal": "Dal and rice",
+          "list_price": 89,
+          "food": 85,
+          "fee": 12,
+          "total": 97,
+          "baseline": 119,
+          "saving": 22
+        },
+        {
+          "id": 8,
+          "name": "Student 9",
+          "diet": "veg",
+          "budget": 115,
+          "meal": "Dal and rice",
+          "list_price": 89,
+          "food": 85,
+          "fee": 12,
+          "total": 97,
+          "baseline": 119,
+          "saving": 22
+        }
+      ],
+      "trip_cost": 45,
+      "total": 418,
+      "saving": 90
+    }
+  ],
+  "unmatched": [
+    {
+      "name": "Student 11",
+      "budget": 90,
+      "diet": "veg",
+      "hub": "Main gate",
+      "window": "18:30–19:00",
+      "reason": "No feasible pooled meal under current budget, window and pool-size constraints"
+    },
+    {
+      "name": "Student 12",
+      "budget": 130,
+      "diet": "nonveg",
+      "hub": "Main gate",
+      "window": "18:30–19:00",
+      "reason": "No feasible pooled meal under current budget, window and pool-size constraints"
+    }
+  ],
+  "metrics": {
+    "requests": 12,
+    "matched": 10,
+    "pools": 2,
+    "baseline_spend": 1270,
+    "pooled_spend": 1021,
+    "student_savings": 249,
+    "baseline_trips": 10,
+    "pooled_trips": 2,
+    "baseline_delivery_proxy": 300,
+    "pooled_delivery_proxy": 90,
+    "restaurant_discount": 45,
+    "fee_rounding_surplus": 6
+  }
+}
